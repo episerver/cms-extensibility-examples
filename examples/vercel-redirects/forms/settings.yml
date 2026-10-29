@@ -1,0 +1,22 @@
+sections:
+  - key: vercel
+    label: Vercel Configuration
+    elements:
+      - type: secret
+        key: apiToken
+        label: API Token
+        help: A Vercel API token with access to the project's bulk redirects.
+        required: true
+      - type: text
+        key: projectId
+        label: Project ID
+        help: The ID of the Vercel project to manage redirects for.
+        required: true
+      - type: text
+        key: teamId
+        label: Team ID (optional)
+        help: Required only if the project belongs to a Vercel team.
+      - type: button
+        label: Save
+        action: save
+        style: primary

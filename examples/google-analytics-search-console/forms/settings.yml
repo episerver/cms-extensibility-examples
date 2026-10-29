@@ -1,0 +1,28 @@
+sections:
+  - key: google_analytics
+    label: Google Analytics & Search Console
+    elements:
+      - type: text
+        key: ga4PropertyId
+        label: GA4 Property ID
+        help: >-
+          Numeric property ID from GA4 Admin (e.g. 123456789).
+      - type: text
+        key: gscSiteUrl
+        label: Search Console Property
+        help: >-
+          The property exactly as the Search Console property selector shows it. Enter a full URL including
+          protocol (e.g. https://example.com/) for a URL-prefix property, or a bare domain (e.g. example.com
+          or blog.example.com) for a Domain property - the shape is detected from what you enter, and the
+          sc-domain: prefix is added for you if you leave it off. A Domain property covers every subdomain, so
+          per-page lookups resolve against https://example.com/ and will miss pages served from www unless the
+          page supplies an absolute URL.
+      - type: secret
+        key: serviceAccountJson
+        label: Service Account JSON
+        help: >-
+          Paste the full contents of the Google service account JSON key file. The service account must have Viewer access on the GA4 property and be added as a user in Search Console. Leave blank to keep the stored key.
+      - type: button
+        label: Save
+        action: saveGoogleCredentials
+        style: primary

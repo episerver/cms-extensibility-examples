@@ -1,0 +1,25 @@
+meta:
+  app_id: google_analytics_search_console
+  display_name: Google Analytics & Search Performance
+  vendor: optimizely
+  summary: GA4 metrics and Search Console query performance for the open CMS page.
+  support_url: https://support.optimizely.com
+  contact_email: support@optimizely.com
+  categories:
+    - Analytics & Reporting
+  availability:
+    - all
+
+runtime: node22-cms-ext
+
+functions:
+  ga_analytics:
+    entry_point: GaAnalytics
+    description: Backend proxy for GA4 Data API and Google Search Console API.
+    accepts: cms_ui_extension
+
+ui_extensions:
+  sidebar:
+    - name: google-analytics-search
+      entry_point: GoogleAnalytics
+      display_name: Analytics & Search

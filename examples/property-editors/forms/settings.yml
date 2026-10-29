@@ -1,0 +1,13 @@
+sections:
+  - key: google
+    label: Google Maps Configuration
+    elements:
+      - type: secret
+        key: apiKey
+        label: API Key
+        help: A Google Maps API key with Maps Static API and Geocoding API enabled.
+        required: true
+      - type: button
+        label: Save
+        action: save
+        style: primary

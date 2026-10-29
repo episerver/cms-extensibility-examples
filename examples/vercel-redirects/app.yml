@@ -1,0 +1,29 @@
+meta:
+  app_id: vercel_redirects
+  display_name: Vercel Redirects
+  vendor: optimizely
+  summary: Manage Vercel project redirects from the CMS.
+  support_url: https://support.optimizely.com
+  contact_email: support@optimizely.com
+  categories:
+    - Testing & Utilities
+  availability:
+    - all
+
+runtime: node22-cms-ext
+
+functions:
+  vercel_redirects:
+    entry_point: VercelRedirects
+    description: Backend proxy for Vercel Bulk Redirects API.
+    accepts: cms_ui_extension
+
+ui_extensions:
+  sidebar:
+    - name: page-redirect-panel
+      entry_point: PageRedirect
+      display_name: Page Redirect
+  view:
+    - name: redirect-manager-panel
+      entry_point: RedirectManager
+      display_name: Redirect Manager

@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.yarn/
+.pnp.*
+*.log
+.DS_Store
+
+# Local settings and secrets
+.env
+.env.*
+.ocp-local/
+.claude/

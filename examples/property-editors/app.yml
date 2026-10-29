@@ -1,0 +1,43 @@
+meta:
+  app_id: property_editor_examples
+  display_name: Property Editor Examples
+  vendor: optimizely
+  summary: Example property editors for CMS content properties.
+  support_url: https://support.optimizely.com
+  contact_email: support@optimizely.com
+  categories:
+    - Testing & Utilities
+  availability:
+    - all
+
+runtime: node22-cms-ext
+
+functions:
+  google_maps_config:
+    entry_point: GoogleMapsConfig
+    description: Returns Google Maps configuration and proxies geocoding for UI extensions.
+    accepts: cms_ui_extension
+
+ui_extensions:
+  property-editor:
+    - name: color-picker
+      entry_point: ColorPicker
+      display_name: Color Picker
+      metadata:
+        property_type: string
+    - name: coordinate-picker
+      entry_point: CoordinatePicker
+      display_name: Coordinate Picker
+      metadata:
+        property_type: string
+    - name: icon-picker
+      entry_point: IconPicker
+      display_name: Icon Picker
+      metadata:
+        property_type: string
+        property_format: shortstring
+    - name: embed-preview
+      entry_point: EmbedPreview
+      display_name: Embed Preview
+      metadata:
+        property_type: string
